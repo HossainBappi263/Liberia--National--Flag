@@ -1,0 +1,101 @@
+.body{
+    width: 400px;
+    height: 200px;
+    background-color: rgb(231, 9, 9);
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+.whitepart{
+    width: 400px;
+    height: 22.72px;
+    background-color: white;
+    position: absolute;
+    top: 14%; left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+.whitepartone{
+   width: 400px;
+    height: 22.72px;
+    background-color: white;
+    position: absolute;
+    top: 34%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.whiteparttwo{
+    width: 400px;
+    height: 22.72px;
+    background-color: white;
+    position: absolute;
+    top: 53%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.whitepartthree{
+    width: 400px;
+    height: 22.72px;
+    background-color: white;
+    position: absolute;
+    top: 73%;
+    left: 50%;
+    transform: translate(-50%, -50%)
+}
+.whitepartfour{
+   width: 400px;
+    height: 22.72x;
+    background-color: white;
+    position: absolute;
+    top: 74%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+.whitepartfive{
+    width: 400px;
+    height: 22.72px;
+    background-color: white;
+    position: absolute;
+    top: 74%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+
+}
+.linehide{
+    width: 400px;
+    height: 22.72px;
+    background-color: white;
+    position: absolute;
+    top: 96%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.starone{
+    width: 136px;
+    height: 136px;
+    background-color: rgb(12, 12, 119);
+    position: absolute;
+    top: 13%;
+    left: 9%;
+    transform: translate(-50%, -50%);
+
+
+
+
+
+
+
+
+
+}
+.star{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
